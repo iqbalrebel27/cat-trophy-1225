@@ -14,3 +14,5 @@ worn as a crown. No words anywhere in the image.
 (`MAKEFUN_OUTPUT_DIR`, else `/output`, else `./output`).
 
 Run: `python3 main.py`
+
+License: MIT (see `LICENSE`).
